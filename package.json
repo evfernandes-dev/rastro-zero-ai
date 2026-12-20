@@ -8,6 +8,7 @@
   "scripts": {
     "test": "node --test",
     "train": "node experimento.mjs train",
-    "evaluate": "node experimento.mjs evaluate"
+    "evaluate": "node experimento.mjs evaluate",
+    "verify": "node scripts/verify.mjs"
   }
 }
