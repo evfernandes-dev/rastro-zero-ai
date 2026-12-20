@@ -1,0 +1,11 @@
+{
+  "name": "rastro-zero-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small, reproducible experiment in learning to pilot a ship.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test"
+  }
+}
