@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
+import { trainingCurve } from './src/evaluation/curve.mjs';
 import { report } from './src/evaluation/report.mjs';
 import { checkpoint } from './src/model.mjs';
 import { protocol } from './src/protocol.mjs';
@@ -24,6 +25,7 @@ function runTraining(args) {
   const model = checkpoint(p, result);
   mkdirSync(runs, { recursive: true });
   writeFileSync(localModel, JSON.stringify(model, null, 2) + '\n');
+  writeFileSync(new URL('training.svg', runs), trainingCurve(model));
   console.log(`${model.episodes} games. Saved ${localModel.pathname}`);
 }
 
