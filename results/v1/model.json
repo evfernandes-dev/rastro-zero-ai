@@ -1,0 +1,126 @@
+{
+  "format": "rastro-zero/cem-v1",
+  "protocol": {
+    "seconds": 240,
+    "samplerSeed": 4137,
+    "generations": 20,
+    "population": 24,
+    "games": 5,
+    "keep": 6,
+    "trainStart": 1,
+    "testStart": 20001,
+    "testGames": 100
+  },
+  "episodes": 2400,
+  "weights": {
+    "drones": -1.5203579600028228,
+    "shots": -1.8193541573434242,
+    "cells": 1.0614165192808338,
+    "edge": -1.101158518759288,
+    "cuts": 0.42983293225355357,
+    "dash": -0.49805728683902223,
+    "heading": 0.002720629117690503
+  },
+  "history": [
+    {
+      "generation": 1,
+      "average": 17896,
+      "top": 34263
+    },
+    {
+      "generation": 2,
+      "average": 28561,
+      "top": 55981
+    },
+    {
+      "generation": 3,
+      "average": 44783,
+      "top": 89768
+    },
+    {
+      "generation": 4,
+      "average": 87831,
+      "top": 110307
+    },
+    {
+      "generation": 5,
+      "average": 99898,
+      "top": 119182
+    },
+    {
+      "generation": 6,
+      "average": 99831,
+      "top": 121818
+    },
+    {
+      "generation": 7,
+      "average": 116636,
+      "top": 124494
+    },
+    {
+      "generation": 8,
+      "average": 115231,
+      "top": 125365
+    },
+    {
+      "generation": 9,
+      "average": 121151,
+      "top": 126769
+    },
+    {
+      "generation": 10,
+      "average": 121537,
+      "top": 127814
+    },
+    {
+      "generation": 11,
+      "average": 124056,
+      "top": 130211
+    },
+    {
+      "generation": 12,
+      "average": 125419,
+      "top": 131365
+    },
+    {
+      "generation": 13,
+      "average": 125285,
+      "top": 132720
+    },
+    {
+      "generation": 14,
+      "average": 128504,
+      "top": 133296
+    },
+    {
+      "generation": 15,
+      "average": 127928,
+      "top": 132290
+    },
+    {
+      "generation": 16,
+      "average": 127436,
+      "top": 133467
+    },
+    {
+      "generation": 17,
+      "average": 128136,
+      "top": 133556
+    },
+    {
+      "generation": 18,
+      "average": 129491,
+      "top": 133927
+    },
+    {
+      "generation": 19,
+      "average": 130648,
+      "top": 134318
+    },
+    {
+      "generation": 20,
+      "average": 127453,
+      "top": 134157
+    }
+  ]
+}
