@@ -4,6 +4,9 @@ Can a pilot learn when to dash? In this headless arcade game, the ship fires
 on its own. Every 100 ms, the pilot scores up to 17 moves using seven signals.
 The cross-entropy method (CEM) learns their weights from final scores.
 
+This is policy optimization, not an LLM: the trained model is just those seven
+weights, with no neural network or language model involved.
+
 ## Try it
 
 Node.js 22+ only. No packages, browser or GPU needed.
